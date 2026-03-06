@@ -1,0 +1,9 @@
+project:
+  name: aig-vcr-handson
+instance:
+  name: dev
+  runtime: nodejs20
+  region: aws.euw1
+  entrypoint:
+    - node
+    - index.js
